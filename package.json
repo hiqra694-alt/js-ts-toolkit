@@ -1,0 +1,24 @@
+{
+  "name": "js-ts-toolkit",
+  "version": "1.0.0",
+  "description": "A small utility toolkit built with modern JavaScript and converted to TypeScript, featuring type-safe functions for deep cloning, debouncing, fetching, and array grouping.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hiqra694-alt/js-ts-toolkit.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/hiqra694-alt/js-ts-toolkit/issues"
+  },
+  "homepage": "https://github.com/hiqra694-alt/js-ts-toolkit#readme",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
